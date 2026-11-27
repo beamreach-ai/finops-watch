@@ -1,0 +1,11 @@
+# FinOps Watch
+
+Price changes, new instance generations, commitment and billing changes from AWS, Azure and Google Cloud, the day they are announced. One card per change: what changed, who it affects and what it is worth at list price. Each card links to a full page with the commands to check your own account.
+
+| Published | Change | Cloud | Full page |
+| --- | --- | --- | --- |
+| | The first cards are being written. | | |
+
+*Drafted with AI assistance; every price and calculation checked by a second agent against the provider's pages. Prices are list prices.*
+
+Maintained by [Beamreach](https://beamreach.ai/docs/finops-watch.html). Cards are generated from the full pages; corrections are welcome as issues.

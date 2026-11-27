@@ -1,0 +1,10 @@
+title: FinOps Watch
+description: Cloud pricing and billing changes from AWS, Azure and Google Cloud: who it affects, what it is worth, what to do.
+url: https://beamreach-ai.github.io
+baseurl: /finops-watch
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - README.md
