@@ -12,6 +12,7 @@ Price changes, new instance generations, commitment and billing changes from AWS
 | 30 November 2026 | [Amazon RDS for MariaDB 10.6: end of standard support](https://beamreach-ai.github.io/finops-watch/rds-for-mariadb-10-6-end-of-support-2026/) | AWS | [beamreach.ai](https://beamreach.ai/docs/rds-for-mariadb-10-6-end-of-support-2026.html) |
 | 30 November 2026 | [Amazon EKS 1.34: end of standard support](https://beamreach-ai.github.io/finops-watch/eks-1-34-end-of-support-2026/) | AWS | [beamreach.ai](https://beamreach.ai/docs/eks-1-34-end-of-support-2026.html) |
 | 30 November 2026 | [AWS Glue Pricing 2026](https://beamreach-ai.github.io/finops-watch/aws-glue-offers-graviton-based-workers-delivering-up-2026-11/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-glue-offers-graviton-based-workers-delivering-up-2026-11.html) |
+| 30 November 2026 | [Amazon ECR Public Pricing 2026](https://beamreach-ai.github.io/finops-watch/aws-find-buy-pull-premium-container-content-ecr-2026-11/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-find-buy-pull-premium-container-content-ecr-2026-11.html) |
 | 30 November 2026 | [NatGateway-Bytes and NatGateway-Hours](https://beamreach-ai.github.io/finops-watch/aws-bill-nat-gateway-bytes/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bill-nat-gateway-bytes.html) |
 | 27 November 2026 | [AWS WAF Pricing 2027](https://beamreach-ai.github.io/finops-watch/aws-waf-introduces-simplified-pricing-2026-11/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-waf-introduces-simplified-pricing-2026-11.html) |
 
