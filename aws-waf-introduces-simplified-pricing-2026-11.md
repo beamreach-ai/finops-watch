@@ -1,11 +1,11 @@
 ---
-title: "AWS WAF New Pricing From February 2027: What It Costs and What to Do"
+title: "AWS WAF Pricing 2027: Cost per Month Under the New Model, and What to Do"
 description: "From 1 Feb 2027 AWS WAF bills $0.01 per protected resource hour, $0.60 per million requests and $5.00 per million premium requests. Web ACL and rule fees go. Shared web ACLs can cost more."
 permalink: /aws-waf-introduces-simplified-pricing-2026-11/
 date: 2026-11-27
 ---
 
-# AWS WAF New Pricing From February 2027: What It Costs and What to Do
+# AWS WAF Pricing 2027: Cost per Month Under the New Model, and What to Do
 
 From usage on 1 February 2027, AWS WAF stops charging for web ACLs, rules, rule groups, extra capacity, CAPTCHA and Challenge. It bills $0.01 per hour per protected resource (about $7.30 per month), $0.60 per million inspected requests, and $5.00 per million premium-inspected requests, at list price in every Region. Most single-resource web ACLs get cheaper, but one web ACL shared by many low-traffic resources can cost far more: 50 Application Load Balancers on one web ACL go from $11.20 (US East (N. Virginia) list price today) to $366.20 per month at list price.
 
@@ -21,7 +21,7 @@ From usage on 1 February 2027, AWS WAF stops charging for web ACLs, rules, rule 
 
 ## Details
 
-How to check whether it applies to you, the steps and what to watch out for are on the full page: [AWS WAF New Pricing From February 2027: What It Costs and What to Do](https://beamreach.ai/docs/aws-waf-introduces-simplified-pricing-2026-11.html).
+How to check whether it applies to you, the steps and what to watch out for are on the full page: [AWS WAF Pricing 2027: Cost per Month Under the New Model, and What to Do](https://beamreach.ai/docs/aws-waf-introduces-simplified-pricing-2026-11.html).
 
 ## Sources
 

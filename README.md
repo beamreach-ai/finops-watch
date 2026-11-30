@@ -4,7 +4,8 @@ Price changes, new instance generations, commitment and billing changes from AWS
 
 | Published | Change | Cloud | Full page |
 | --- | --- | --- | --- |
-| 27 November 2026 | [AWS WAF New Pricing From February 2027](https://beamreach-ai.github.io/finops-watch/aws-waf-introduces-simplified-pricing-2026-11/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-waf-introduces-simplified-pricing-2026-11.html) |
+| 30 November 2026 | [AWS Glue Pricing 2026](https://beamreach-ai.github.io/finops-watch/aws-glue-offers-graviton-based-workers-delivering-up-2026-11/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-glue-offers-graviton-based-workers-delivering-up-2026-11.html) |
+| 27 November 2026 | [AWS WAF Pricing 2027](https://beamreach-ai.github.io/finops-watch/aws-waf-introduces-simplified-pricing-2026-11/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-waf-introduces-simplified-pricing-2026-11.html) |
 
 *Drafted with AI assistance; every price and calculation checked by a second agent against the provider's pages. Prices are list prices.*
 
