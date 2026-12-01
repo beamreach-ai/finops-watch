@@ -9,6 +9,8 @@ Price changes, new instance generations, commitment and billing changes from AWS
 
 | Published | Change | Cloud | Full page |
 | --- | --- | --- | --- |
+| 1 December 2026 | [Standard Data Transfer Out (Bandwidth)](https://beamreach-ai.github.io/finops-watch/azure-bill-bandwidth-data-transfer-out/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-bandwidth-data-transfer-out.html) |
+| 1 December 2026 | [PublicIPv4:InUseAddress and IdleAddress](https://beamreach-ai.github.io/finops-watch/aws-bill-public-ipv4-address/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bill-public-ipv4-address.html) |
 | 30 November 2026 | [Amazon RDS for MariaDB 10.6: end of standard support](https://beamreach-ai.github.io/finops-watch/rds-for-mariadb-10-6-end-of-support-2026/) | AWS | [beamreach.ai](https://beamreach.ai/docs/rds-for-mariadb-10-6-end-of-support-2026.html) |
 | 30 November 2026 | [Amazon EKS 1.34: end of standard support](https://beamreach-ai.github.io/finops-watch/eks-1-34-end-of-support-2026/) | AWS | [beamreach.ai](https://beamreach.ai/docs/eks-1-34-end-of-support-2026.html) |
 | 30 November 2026 | [AWS Glue Pricing 2026](https://beamreach-ai.github.io/finops-watch/aws-glue-offers-graviton-based-workers-delivering-up-2026-11/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-glue-offers-graviton-based-workers-delivering-up-2026-11.html) |
