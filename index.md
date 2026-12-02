@@ -9,6 +9,7 @@ Price changes, new instance generations, commitment and billing changes from AWS
 
 | Published | Change | Cloud | Full page |
 | --- | --- | --- | --- |
+| 2 December 2026 | [Google Kubernetes Engine (GKE) 1.34: estimated end of standard support: non-Extended-chann](https://beamreach-ai.github.io/finops-watch/google-kubernetes-engine-gke-1-34-end-of-support-2027/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/google-kubernetes-engine-gke-1-34-end-of-support-2027.html) |
 | 1 December 2026 | [Standard Data Transfer Out (Bandwidth)](https://beamreach-ai.github.io/finops-watch/azure-bill-bandwidth-data-transfer-out/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-bandwidth-data-transfer-out.html) |
 | 1 December 2026 | [PublicIPv4:InUseAddress and IdleAddress](https://beamreach-ai.github.io/finops-watch/aws-bill-public-ipv4-address/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bill-public-ipv4-address.html) |
 | 30 November 2026 | [Amazon RDS for MariaDB 10.6: end of standard support](https://beamreach-ai.github.io/finops-watch/rds-for-mariadb-10-6-end-of-support-2026/) | AWS | [beamreach.ai](https://beamreach.ai/docs/rds-for-mariadb-10-6-end-of-support-2026.html) |
