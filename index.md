@@ -9,6 +9,7 @@ Price changes, new instance generations, commitment and billing changes from AWS
 
 | Published | Change | Cloud | Full page |
 | --- | --- | --- | --- |
+| 9 December 2026 | [AWS AI Cost Governance Pricing 2026](https://beamreach-ai.github.io/finops-watch/aws-ai-cost-governance-billing-cost-management-2026-12/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-ai-cost-governance-billing-cost-management-2026-12.html) |
 | 2 December 2026 | [Google Kubernetes Engine (GKE) 1.34: estimated end of standard support: non-Extended-chann](https://beamreach-ai.github.io/finops-watch/google-kubernetes-engine-gke-1-34-end-of-support-2027/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/google-kubernetes-engine-gke-1-34-end-of-support-2027.html) |
 | 2 December 2026 | [CloudWatch Omni Pricing 2026](https://beamreach-ai.github.io/finops-watch/aws-cloudwatch-omni-includes-agent-experiments-agent-cost-2026-12/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-cloudwatch-omni-includes-agent-experiments-agent-cost-2026-12.html) |
 | 1 December 2026 | [Standard Data Transfer Out (Bandwidth)](https://beamreach-ai.github.io/finops-watch/azure-bill-bandwidth-data-transfer-out/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-bandwidth-data-transfer-out.html) |
