@@ -9,6 +9,10 @@ Price changes, new instance generations, commitment and billing changes from AWS
 
 | Published | Change | Cloud | Full page |
 | --- | --- | --- | --- |
+| 11 December 2026 | [EC2 I9g and I9ge Pricing 2026](https://beamreach-ai.github.io/finops-watch/aws-introducing-storage-optimized-ec2-i9g-i9ge-instances-2026-12/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-introducing-storage-optimized-ec2-i9g-i9ge-instances-2026-12.html) |
+| 11 December 2026 | [EC2 X9g Pricing 2026](https://beamreach-ai.github.io/finops-watch/aws-introducing-memory-optimized-ec2-x9g-x9gd-instances-2026-12/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-introducing-memory-optimized-ec2-x9g-x9gd-instances-2026-12.html) |
+| 11 December 2026 | [EC2 P7 Pricing 2026](https://beamreach-ai.github.io/finops-watch/aws-ec2-p7-verarubin-ultraservers-p7-rubin-instances-2026-12/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-ec2-p7-verarubin-ultraservers-p7-rubin-instances-2026-12.html) |
+| 11 December 2026 | [Amazon Bedrock AgentCore Pricing 2026](https://beamreach-ai.github.io/finops-watch/aws-bedrock-agentcore-adds-cost-visibility-every-agent-2026-12/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bedrock-agentcore-adds-cost-visibility-every-agent-2026-12.html) |
 | 10 December 2026 | [RDS MySQL Extended Support Pricing 2026](https://beamreach-ai.github.io/finops-watch/aws-rds-mysql-rds-extended-support-minor-versions-2026-12/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-rds-mysql-rds-extended-support-minor-versions-2026-12.html) |
 | 9 December 2026 | [AWS AI Cost Governance Pricing 2026](https://beamreach-ai.github.io/finops-watch/aws-ai-cost-governance-billing-cost-management-2026-12/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-ai-cost-governance-billing-cost-management-2026-12.html) |
 | 2 December 2026 | [Google Kubernetes Engine (GKE) 1.34: estimated end of standard support: non-Extended-chann](https://beamreach-ai.github.io/finops-watch/google-kubernetes-engine-gke-1-34-end-of-support-2027/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/google-kubernetes-engine-gke-1-34-end-of-support-2027.html) |
