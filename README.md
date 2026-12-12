@@ -4,7 +4,10 @@ Price changes, new instance generations, commitment and billing changes from AWS
 
 | Published | Change | Cloud | Full page |
 | --- | --- | --- | --- |
+| 12 December 2026 | [Cloud NAT Gateway Uptime and Data Processing](https://beamreach-ai.github.io/finops-watch/gcp-bill-cloud-nat/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-bill-cloud-nat.html) |
+| 12 December 2026 | [Log Analytics Data Ingestion](https://beamreach-ai.github.io/finops-watch/azure-bill-log-analytics-ingestion/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-log-analytics-ingestion.html) |
 | 12 December 2026 | [IAM Access Analyzer Pricing 2026](https://beamreach-ai.github.io/finops-watch/aws-iam-extends-no-cost-unused-access-analyzer-2026-12/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-iam-extends-no-cost-unused-access-analyzer-2026-12.html) |
+| 12 December 2026 | [RDS Extended Support charges](https://beamreach-ai.github.io/finops-watch/aws-bill-rds-extended-support/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bill-rds-extended-support.html) |
 | 11 December 2026 | [Google Kubernetes Engine (GKE) 1.32: estimated end of extended support: Extended channel c](https://beamreach-ai.github.io/finops-watch/google-kubernetes-engine-gke-1-32-end-of-support-2027/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/google-kubernetes-engine-gke-1-32-end-of-support-2027.html) |
 | 11 December 2026 | [Network Inter Zone Egress](https://beamreach-ai.github.io/finops-watch/gcp-bill-inter-zone-egress/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-bill-inter-zone-egress.html) |
 | 11 December 2026 | [Network Inter Region Egress](https://beamreach-ai.github.io/finops-watch/gcp-bill-inter-region-egress/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-bill-inter-region-egress.html) |
