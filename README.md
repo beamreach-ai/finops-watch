@@ -4,6 +4,7 @@ Price changes, new instance generations, commitment and billing changes from AWS
 
 | Published | Change | Cloud | Full page |
 | --- | --- | --- | --- |
+| 14 December 2026 | [Azure Database for MySQL - Flexible Server 8.0: end of Azure standard support](https://beamreach-ai.github.io/finops-watch/azure-database-for-mysql-flexible-server-8-0-end-of-support-2027/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-database-for-mysql-flexible-server-8-0-end-of-support-2027.html) |
 | 12 December 2026 | [Cloud NAT Gateway Uptime and Data Processing](https://beamreach-ai.github.io/finops-watch/gcp-bill-cloud-nat/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-bill-cloud-nat.html) |
 | 12 December 2026 | [Log Analytics Data Ingestion](https://beamreach-ai.github.io/finops-watch/azure-bill-log-analytics-ingestion/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-log-analytics-ingestion.html) |
 | 12 December 2026 | [IAM Access Analyzer Pricing 2026](https://beamreach-ai.github.io/finops-watch/aws-iam-extends-no-cost-unused-access-analyzer-2026-12/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-iam-extends-no-cost-unused-access-analyzer-2026-12.html) |
