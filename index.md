@@ -9,6 +9,10 @@ Price changes, new instance generations, commitment and billing changes from AWS
 
 | Published | Change | Cloud | Full page |
 | --- | --- | --- | --- |
+| 15 December 2026 | [Cloud Logging Log Volume (ingestion)](https://beamreach-ai.github.io/finops-watch/gcp-bill-cloud-logging-volume/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-bill-cloud-logging-volume.html) |
+| 15 December 2026 | [Log Analytics Data Retention](https://beamreach-ai.github.io/finops-watch/azure-bill-log-analytics-retention/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-log-analytics-retention.html) |
+| 15 December 2026 | [Inter-Region Data Transfer Out](https://beamreach-ai.github.io/finops-watch/azure-bill-inter-region-data-transfer/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-inter-region-data-transfer.html) |
+| 15 December 2026 | [CloudWatch DataProcessing-Bytes (log ingestion)](https://beamreach-ai.github.io/finops-watch/aws-bill-cloudwatch-logs-ingestion/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bill-cloudwatch-logs-ingestion.html) |
 | 14 December 2026 | [Azure Database for MySQL - Flexible Server 8.0: end of Azure standard support](https://beamreach-ai.github.io/finops-watch/azure-database-for-mysql-flexible-server-8-0-end-of-support-2027/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-database-for-mysql-flexible-server-8-0-end-of-support-2027.html) |
 | 14 December 2026 | [EKS extended support (AmazonEKS-Hours:perCluster)](https://beamreach-ai.github.io/finops-watch/aws-bill-eks-extended-support/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bill-eks-extended-support.html) |
 | 12 December 2026 | [Cloud NAT Gateway Uptime and Data Processing](https://beamreach-ai.github.io/finops-watch/gcp-bill-cloud-nat/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-bill-cloud-nat.html) |
