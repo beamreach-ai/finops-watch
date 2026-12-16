@@ -4,6 +4,7 @@ Price changes, new instance generations, commitment and billing changes from AWS
 
 | Published | Change | Cloud | Full page |
 | --- | --- | --- | --- |
+| 16 December 2026 | [EBS:VolumeUsage.gp2](https://beamreach-ai.github.io/finops-watch/aws-bill-ebs-gp2-volumes/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bill-ebs-gp2-volumes.html) |
 | 15 December 2026 | [Cloud Logging Log Volume (ingestion)](https://beamreach-ai.github.io/finops-watch/gcp-bill-cloud-logging-volume/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-bill-cloud-logging-volume.html) |
 | 15 December 2026 | [Log Analytics Data Retention](https://beamreach-ai.github.io/finops-watch/azure-bill-log-analytics-retention/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-log-analytics-retention.html) |
 | 15 December 2026 | [Inter-Region Data Transfer Out](https://beamreach-ai.github.io/finops-watch/azure-bill-inter-region-data-transfer/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-inter-region-data-transfer.html) |
