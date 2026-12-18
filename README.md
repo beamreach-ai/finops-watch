@@ -4,6 +4,9 @@ Price changes, new instance generations, commitment and billing changes from AWS
 
 | Published | Change | Cloud | Full page |
 | --- | --- | --- | --- |
+| 18 December 2026 | [Storage PD Capacity, Balanced PD and SSD backed PD Capacity](https://beamreach-ai.github.io/finops-watch/gcp-bill-persistent-disk/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-bill-persistent-disk.html) |
+| 18 December 2026 | [Premium SSD Managed Disks (P10 LRS Disk)](https://beamreach-ai.github.io/finops-watch/azure-bill-premium-ssd-managed-disks/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-premium-ssd-managed-disks.html) |
+| 18 December 2026 | [SavingsPlanNegation and SavingsPlanRecurringFee](https://beamreach-ai.github.io/finops-watch/aws-bill-savings-plan-negation/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bill-savings-plan-negation.html) |
 | 17 December 2026 | [E2 Instance Core and Ram running in Americas](https://beamreach-ai.github.io/finops-watch/gcp-bill-e2-instance-core/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-bill-e2-instance-core.html) |
 | 17 December 2026 | [Blob Storage Write and Read Operations](https://beamreach-ai.github.io/finops-watch/azure-bill-storage-transactions/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-storage-transactions.html) |
 | 17 December 2026 | [S3 Requests-Tier1 and Requests-Tier2](https://beamreach-ai.github.io/finops-watch/aws-bill-s3-requests/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bill-s3-requests.html) |
