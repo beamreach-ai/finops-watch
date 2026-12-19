@@ -4,6 +4,9 @@ Price changes, new instance generations, commitment and billing changes from AWS
 
 | Published | Change | Cloud | Full page |
 | --- | --- | --- | --- |
+| 19 December 2026 | [Storage PD Snapshot](https://beamreach-ai.github.io/finops-watch/gcp-bill-pd-snapshots/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-bill-pd-snapshots.html) |
+| 19 December 2026 | [Managed Disk Snapshots (LRS Snapshot)](https://beamreach-ai.github.io/finops-watch/azure-bill-disk-snapshots/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-disk-snapshots.html) |
+| 19 December 2026 | [Load balancer LCUUsage and LoadBalancerUsage](https://beamreach-ai.github.io/finops-watch/aws-bill-load-balancer-lcu/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bill-load-balancer-lcu.html) |
 | 18 December 2026 | [Storage PD Capacity, Balanced PD and SSD backed PD Capacity](https://beamreach-ai.github.io/finops-watch/gcp-bill-persistent-disk/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-bill-persistent-disk.html) |
 | 18 December 2026 | [Premium SSD Managed Disks (P10 LRS Disk)](https://beamreach-ai.github.io/finops-watch/azure-bill-premium-ssd-managed-disks/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-premium-ssd-managed-disks.html) |
 | 18 December 2026 | [SavingsPlanNegation and SavingsPlanRecurringFee](https://beamreach-ai.github.io/finops-watch/aws-bill-savings-plan-negation/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bill-savings-plan-negation.html) |
