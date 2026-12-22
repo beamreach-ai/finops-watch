@@ -4,6 +4,10 @@ Price changes, new instance generations, commitment and billing changes from AWS
 
 | Published | Change | Cloud | Full page |
 | --- | --- | --- | --- |
+| 22 December 2026 | [Amazon RDS for PostgreSQL 14: end of standard support](https://beamreach-ai.github.io/finops-watch/rds-for-postgresql-14-end-of-support-2027/) | AWS | [beamreach.ai](https://beamreach.ai/docs/rds-for-postgresql-14-end-of-support-2027.html) |
+| 22 December 2026 | [Standard IPv4 Static Public IP](https://beamreach-ai.github.io/finops-watch/azure-bill-public-ip/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-public-ip.html) |
+| 22 December 2026 | [Amazon Aurora PostgreSQL 14: end of standard support](https://beamreach-ai.github.io/finops-watch/aurora-postgresql-14-end-of-support-2027/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aurora-postgresql-14-end-of-support-2027.html) |
+| 22 December 2026 | [Amazon Aurora PostgreSQL 12: RDS Extended Support year 3 pricing starts](https://beamreach-ai.github.io/finops-watch/aurora-postgresql-12-end-of-support-2027/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aurora-postgresql-12-end-of-support-2027.html) |
 | 19 December 2026 | [Storage PD Snapshot](https://beamreach-ai.github.io/finops-watch/gcp-bill-pd-snapshots/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-bill-pd-snapshots.html) |
 | 19 December 2026 | [Managed Disk Snapshots (LRS Snapshot)](https://beamreach-ai.github.io/finops-watch/azure-bill-disk-snapshots/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-disk-snapshots.html) |
 | 19 December 2026 | [Load balancer LCUUsage and LoadBalancerUsage](https://beamreach-ai.github.io/finops-watch/aws-bill-load-balancer-lcu/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bill-load-balancer-lcu.html) |
