@@ -4,6 +4,9 @@ Price changes, new instance generations, commitment and billing changes from AWS
 
 | Published | Change | Cloud | Full page |
 | --- | --- | --- | --- |
+| 24 December 2026 | [Cloud Storage Class A and Class B Operations](https://beamreach-ai.github.io/finops-watch/gcp-bill-gcs-operations/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-bill-gcs-operations.html) |
+| 24 December 2026 | [Application Gateway Standard_v2 Capacity Units](https://beamreach-ai.github.io/finops-watch/azure-bill-application-gateway/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-application-gateway.html) |
+| 24 December 2026 | [AWSSecretsManager-Secrets](https://beamreach-ai.github.io/finops-watch/aws-bill-secrets-manager-secrets/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bill-secrets-manager-secrets.html) |
 | 23 December 2026 | [Amazon RDS for PostgreSQL 12: RDS Extended Support year 3 pricing starts](https://beamreach-ai.github.io/finops-watch/rds-for-postgresql-12-end-of-support-2027/) | AWS | [beamreach.ai](https://beamreach.ai/docs/rds-for-postgresql-12-end-of-support-2027.html) |
 | 23 December 2026 | [Cloud Storage Standard Storage](https://beamreach-ai.github.io/finops-watch/gcp-bill-gcs-standard-storage/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-bill-gcs-standard-storage.html) |
 | 23 December 2026 | [Standard Load Balancer Data Processed and Rules](https://beamreach-ai.github.io/finops-watch/azure-bill-load-balancer/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-load-balancer.html) |
