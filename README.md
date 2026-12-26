@@ -4,6 +4,8 @@ Price changes, new instance generations, commitment and billing changes from AWS
 
 | Published | Change | Cloud | Full page |
 | --- | --- | --- | --- |
+| 26 December 2026 | [VPN Gateway (VpnGw1)](https://beamreach-ai.github.io/finops-watch/azure-bill-vpn-gateway/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-vpn-gateway.html) |
+| 26 December 2026 | [CloudTrail PaidEventsRecorded and DataEventsRecorded](https://beamreach-ai.github.io/finops-watch/aws-bill-cloudtrail-events/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bill-cloudtrail-events.html) |
 | 25 December 2026 | [Cloud SQL for PostgreSQL vCPU and RAM](https://beamreach-ai.github.io/finops-watch/gcp-bill-cloud-sql-vcpu/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-bill-cloud-sql-vcpu.html) |
 | 25 December 2026 | [Azure Firewall Deployment and Data Processed](https://beamreach-ai.github.io/finops-watch/azure-bill-azure-firewall/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-azure-firewall.html) |
 | 25 December 2026 | [AWS Config ConfigurationItemRecorded](https://beamreach-ai.github.io/finops-watch/aws-bill-aws-config-items/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bill-aws-config-items.html) |
