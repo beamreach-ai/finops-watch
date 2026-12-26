@@ -4,8 +4,12 @@ Price changes, new instance generations, commitment and billing changes from AWS
 
 | Published | Change | Cloud | Full page |
 | --- | --- | --- | --- |
+| 26 December 2026 | [Vertex AI Pricing 2027](https://beamreach-ai.github.io/finops-watch/gcp-vertex-ai-starts-charging-cache-write-pricing-for-2026-12/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-vertex-ai-starts-charging-cache-write-pricing-for-2026-12.html) |
+| 26 December 2026 | [Google Cloud Audit Manager Pricing 2027](https://beamreach-ai.github.io/finops-watch/gcp-google-cloud-audit-manager-moves-to-pay-as-you-go-2026-12/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-google-cloud-audit-manager-moves-to-pay-as-you-go-2026-12.html) |
 | 26 December 2026 | [VPN Gateway (VpnGw1)](https://beamreach-ai.github.io/finops-watch/azure-bill-vpn-gateway/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-vpn-gateway.html) |
+| 26 December 2026 | [Azure Reservations Pricing 2027](https://beamreach-ai.github.io/finops-watch/azure-azure-ends-exchanges-for-new-reservations-on-2026-12/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-azure-ends-exchanges-for-new-reservations-on-2026-12.html) |
 | 26 December 2026 | [CloudTrail PaidEventsRecorded and DataEventsRecorded](https://beamreach-ai.github.io/finops-watch/aws-bill-cloudtrail-events/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bill-cloudtrail-events.html) |
+| 26 December 2026 | [AWS Support Pricing 2027](https://beamreach-ai.github.io/finops-watch/aws-aws-developer-business-and-enterprise-on-ramp-2026-12/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-aws-developer-business-and-enterprise-on-ramp-2026-12.html) |
 | 25 December 2026 | [Cloud SQL for PostgreSQL vCPU and RAM](https://beamreach-ai.github.io/finops-watch/gcp-bill-cloud-sql-vcpu/) | Google Cloud | [beamreach.ai](https://beamreach.ai/docs/gcp-bill-cloud-sql-vcpu.html) |
 | 25 December 2026 | [Azure Firewall Deployment and Data Processed](https://beamreach-ai.github.io/finops-watch/azure-bill-azure-firewall/) | Azure | [beamreach.ai](https://beamreach.ai/docs/azure-bill-azure-firewall.html) |
 | 25 December 2026 | [AWS Config ConfigurationItemRecorded](https://beamreach-ai.github.io/finops-watch/aws-bill-aws-config-items/) | AWS | [beamreach.ai](https://beamreach.ai/docs/aws-bill-aws-config-items.html) |
